@@ -5,6 +5,4 @@
 5. react icons  ✅
 6. import google font
 
-#Now navbar completed according to figma. 
-change the theme to light version
-add assets 
+#Now navbar and Hero section completed according to figma followed by Daisy UI templates, change the theme to light version, add assets to asset folder
