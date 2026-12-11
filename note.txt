@@ -1,0 +1,5 @@
+1. project setup done ✅
+2. install tailwind css ✅
+3. Daisy UI  ✅
+4. react toast
+5. react icon 
