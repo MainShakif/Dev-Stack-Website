@@ -1,7 +1,7 @@
+import { use } from "react";
 import TechnologyCard from "./TechnologyCard";
 
 const Technology = ({ technology }) => {
-  console.log(technology, "from technology");
   return (
     <div>
       <TechnologyCard technology={technology} />

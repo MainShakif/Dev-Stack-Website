@@ -19,8 +19,8 @@ const TechnologyCard = ({ technology }) => {
           <button className="btn">{technology.category}</button>
           <h4>{technology.difficulty}</h4>
 
-          <div className="flex justify-between items-center gap-3">
-            <FaStar />
+          <div className="flex justify-between items-center gap-2">
+            <FaStar className="text-yellow-400" />
             <p>{technology.rating}</p>
           </div>
         </div>

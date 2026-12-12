@@ -17,8 +17,8 @@ const App = () => {
 
   return (
     <div>
-      <NavBar />
-      <Hero />
+      {/* <NavBar />
+      <Hero /> */}
       <Suspense fallback={<p>Loading........</p>}>
         <Technologies technologiesPromise={technologiesPromise} />
       </Suspense>

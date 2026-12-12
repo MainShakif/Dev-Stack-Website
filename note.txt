@@ -1,8 +1,11 @@
 1. project setup done ✅
 2. install tailwind css ✅
 3. Daisy UI  ✅
-4. react toast
+4. react hot toast ✅
 5. react icons  ✅
 6. import google font
 
 #Now navbar and Hero section completed according to figma followed by Daisy UI templates, change the theme to light version, add assets to asset folder
+
+
+#react hot toast
