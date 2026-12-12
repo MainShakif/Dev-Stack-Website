@@ -11,9 +11,9 @@ const NavBar = () => {
           <img className="w-34 hidden md:block" src={logo} />
         </div>
         <div className="navbar-center hidden lg:flex">
-          <ul className="menu menu-horizontal px-1">
+          <ul className="menu menu-horizontal px-1 font-semibold">
             <li>
-              <a>Home</a>
+              <a className="text-[#DB2777]">Home</a>
             </li>
             <li>
               <a>Technologies</a>

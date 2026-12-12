@@ -1,7 +1,7 @@
 import logo from "../assets/logo-text.png";
 const Footer = () => {
   return (
-    <footer className="p-20 sm:p-5">
+    <footer className="p-20 sm:p-5 my-25">
       {/* top part */}
       <section className="grid grid-cols-1 sm:grid-cols-4 gap-8 max-w-7xl mx-auto text-center sm:text-left justify-items-center md:justify-items-stretch">
         <div className="space-y-4 flex flex-col items-center sm:items-start">

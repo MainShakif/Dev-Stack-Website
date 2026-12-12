@@ -1,4 +1,4 @@
-import { use } from "react";
+import { use, useState } from "react";
 import Technology from "./Technology";
 
 const Technologies = ({ technologiesPromise }) => {
@@ -17,7 +17,7 @@ const Technologies = ({ technologiesPromise }) => {
           Pick one technology per category to build your ideal stack.
         </p>
       </div>
-      <div className="grid grid-cols-3 gap-5 max-w-7xl mx-auto mt-25">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-7 max-w-9xl md:max-w-7xl mx-auto mt-7 md:mt-25 p-5">
         {technologies.map((technology) => {
           return <Technology key={technology.id} technology={technology} />;
         })}
