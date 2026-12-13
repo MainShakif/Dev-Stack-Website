@@ -1,10 +1,13 @@
 import TechnologyCard from "./TechnologyCard";
 
-const Technology = ({ technology }) => {
-  console.log(technology, "from technology");
+const Technology = ({ technology, onAdd, selectedStack }) => {
   return (
     <div>
-      <TechnologyCard technology={technology} />
+      <TechnologyCard
+        technology={technology}
+        onAdd={onAdd}
+        selectedStack={selectedStack}
+      />
     </div>
   );
 };
