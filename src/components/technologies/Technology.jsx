@@ -1,14 +1,10 @@
-import { use } from "react";
 import TechnologyCard from "./TechnologyCard";
 
-const Technology = ({ technology, selectedStack, setSelectedStack }) => {
+const Technology = ({ technology }) => {
+  console.log(technology, "from technology");
   return (
     <div>
-      <TechnologyCard
-        technology={technology}
-        selectedStack={selectedStack}
-        setSelectedStack={setSelectedStack}
-      />
+      <TechnologyCard technology={technology} />
     </div>
   );
 };

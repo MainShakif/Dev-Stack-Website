@@ -1,8 +1,20 @@
-const TechListsBox = () => {
+const TechListsBox = ({ selectedStack, setSelectedStack }) => {
+  {
+    selectedStack.map((tech) => (
+      <div className="flex justify-between" key={tech.id}>
+        {tech.name} <button onClick={() => handleRemove(tech.remove)}>X</button>
+      </div>
+    ));
+  }
+
+  const handleRemove = (id) => {
+    setSelectedStack.filter((item) => item.id !== id);
+  };
+
   return (
-    <div className="bg-white border border-gray-100 rounded-xl shadow-sm p-4 h-fit w-full mt-32">
+    <div className="bg-white border border-gray-100 rounded-xl shadow-sm p-4 h-fit w-full mt-58">
       {/* Header */}
-      <div className="space-y-1">
+      <div className="space-y-3">
         <h2 className="text-sm font-bold text-gray-900">Your Stack</h2>
 
         <p className="text-xs text-gray-400">No technologies selected yet.</p>
