@@ -31,7 +31,7 @@ const NavBar = () => {
         </div>
         <div className="navbar-end flex gap-5">
           <button className=" bg-white outline-0 font-bold">Sign In</button>
-          <button className="btn btn-error rounded-3xl py-2 px-7.5 font-bold">
+          <button className="btn rounded-3xl py-2 px-7.5 font-bold bg-linear-to-r from-[#FF5722] via-[#rgba(216, 27, 126, 1)] to-[#7C3AED] border-0">
             Sign Up
           </button>
         </div>

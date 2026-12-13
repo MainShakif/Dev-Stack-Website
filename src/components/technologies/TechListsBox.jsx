@@ -1,6 +1,6 @@
 const TechListsBox = ({ selectedStack, handleRemove, handleRemoveAll }) => {
   return (
-    <div className="bg-white border border-gray-100 rounded-xl shadow-sm p-4 h-fit w-full mt-58">
+    <div className="bg-white border border-gray-100 rounded-xl shadow-sm p-4 h-fit w-full mt-2 md:mt-58">
       {/* Header */}
       <div className="space-y-2">
         <h2 className="text-sm font-bold text-gray-900">

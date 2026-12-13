@@ -1,3 +1,6 @@
+import Navbar from "./components/NavBar";
+import Hero from "./components/Hero";
+import Footer from "./components/Footer";
 import Technologies from "./components/technologies/Technologies";
 import { Suspense, useMemo, useState } from "react";
 import toast from "react-hot-toast";
@@ -41,6 +44,8 @@ const App = () => {
 
   return (
     <div>
+      <Navbar />
+      <Hero />
       <section className="grid grid-cols-1 lg:grid-cols-4 gap-8 items-start max-w-7xl mx-auto px-5 mt-10">
         <div className="lg:col-span-3">
           <Suspense fallback={<p>Loading........</p>}>
@@ -60,6 +65,7 @@ const App = () => {
           />
         </div>
       </section>
+      <Footer />
     </div>
   );
 };
